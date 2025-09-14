@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Interactive Boxes</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <!-- Box 1 -->
+    <div class="box" data-price="10" onclick="toggleBox(this)">
+      <div class="box-header">
+        <span>1 Unit <span class="discount">10% Off</span></span>
+        <span class="price">$10.00 <span class="old-price">$12.00</span></span>
+      </div>
+      <div class="details">
+        <label>Size:</label>
+        <select>
+          <option>S</option><option>M</option><option>L</option>
+        </select><br>
+        <label>Color:</label>
+        <select>
+          <option>Black</option><option>White</option><option>Red</option>
+        </select>
+      </div>
+    </div>
+
+
+    <!-- Box 2 (Most Popular) -->
+    <div class="box" data-price="18" onclick="toggleBox(this)">
+      <div class="most-popular">MOST POPULAR</div>
+      <div class="box-header">
+        <span>2 Units <span class="discount">20% Off</span></span>
+        <span class="price">$18.00 <span class="old-price">$22.00</span></span>
+      </div>
+      <div class="details">
+        <p><strong>Unit 1</strong></p>
+        <label>Size:</label>
+        <select>
+          <option>S</option><option>M</option><option>L</option>
+        </select>
+        <label>Color:</label>
+        <select>
+          <option>Black</option><option>White</option><option>Blue</option>
+        </select>
+
+        <p><strong>Unit 2</strong></p>
+        <label>Size:</label>
+        <select>
+          <option>S</option><option>M</option><option>L</option>
+        </select>
+        <label>Color:</label>
+        <select>
+          <option>Black</option><option>White</option><option>Blue</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Box 3 -->
+    <div class="box" data-price="24" onclick="toggleBox(this)">
+      <div class="box-header">
+        <span>3 Units <span class="discount">30% Off</span></span>
+        <span class="price">$24.00 <span class="old-price">$30.00</span></span>
+      </div>
+      <div class="details">
+        <p>Select sizes and colors for 3 units</p>
+        <label>Size:</label>
+        <select>
+          <option>S</option><option>M</option><option>L</option>
+        </select>
+        <label>Color:</label>
+        <select>
+          <option>Black</option><option>White</option><option>Blue</option>
+        </select>
+      </div>
+    </div>
+
+    <!-- Summary / Free delivery / Total / CTA -->
+    <div class="summary">
+      <div id="freeDelivery" class="free-delivery" aria-hidden="true">Free Delivery</div>
+      <div id="totalLine" class="total-line">Total: <span id="totalAmount">$0.00</span></div>
+      <div class="add-to-cart">+ Add to Cart</div>
+      <div class="powered">@ Powered by Pumper</div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
